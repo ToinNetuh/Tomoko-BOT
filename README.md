@@ -29,7 +29,7 @@ A **Tomoko** é uma bot de WhatsApp. Ela baixa música e vídeo, faz figurinha d
 
 ### Como chamar
 
-- Todo comando começa com **`*`**, tipo `*figurinha` ou `*clima posse go`.
+- Todo comando começa com **`*`**, tipo `*figurinha` ou `*clima goiania go`.
 - Para conversar com ela, é só **marcar a Tomoko** na mensagem.
 - `*menu` mostra tudo, separado por categoria, direto no zap.
 
@@ -103,7 +103,7 @@ A **Tomoko** é uma bot de WhatsApp. Ela baixa música e vídeo, faz figurinha d
 | `*avisoferiado on/off` | aviso na véspera de feriado, ao meio-dia (ligado nos grupos; teste mostra a prévia) |
 | `*modopolitica on/off` | liga o lado político da Tomoko e o jingle no chat (padrão: desligado, só o dono) |
 | `*salario 4500` | salário líquido com INSS e IR de 2026 (\*salario 4500 2dep) |
-| `*clima cidade uf` | banner do clima, ex: \*clima posse go (depois, \*clima sozinho já usa sua cidade) |
+| `*clima cidade uf` | banner do clima, ex: \*clima goiania go (depois, \*clima sozinho já usa sua cidade) |
 | `*climav cidade uf` | o mesmo em cartão vertical |
 | `*traduz idioma` | traduz a msg respondida |
 | `*resume` | resume a msg respondida |
